@@ -1,0 +1,207 @@
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#0f172a;
+    color:#fff;
+}
+
+.container{
+    display:flex;
+    min-height:100vh;
+}
+
+/* SIDEBAR */
+
+.sidebar{
+    width:320px;
+    background:#1e293b;
+    padding:25px;
+    border-right:2px solid #334155;
+}
+
+.sidebar h1{
+    font-size:28px;
+    margin-bottom:5px;
+}
+
+.sidebar p{
+    color:#94a3b8;
+    margin-bottom:30px;
+}
+
+.formulario{
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+}
+
+.formulario h2{
+    margin-bottom:10px;
+}
+
+.formulario label{
+    font-size:14px;
+    font-weight:600;
+}
+
+.formulario input,
+.formulario select{
+    padding:12px;
+    border:none;
+    border-radius:8px;
+    background:#334155;
+    color:white;
+}
+
+.formulario input:focus,
+.formulario select:focus{
+    outline:2px solid #3b82f6;
+}
+
+.formulario button{
+    margin-top:10px;
+    padding:14px;
+    border:none;
+    border-radius:8px;
+    background:#2563eb;
+    color:white;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.formulario button:hover{
+    transform:translateY(-2px);
+    background:#1d4ed8;
+}
+
+/* CONTEÚDO */
+
+.conteudo{
+    flex:1;
+    padding:25px;
+}
+
+.topo{
+    margin-bottom:25px;
+}
+
+.topo h2{
+    font-size:28px;
+}
+
+/* GRID DOS SENSORES */
+
+.grid-sensores{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:20px;
+    margin-bottom:30px;
+}
+
+/* CARD SENSOR */
+
+.card{
+    background:#1e293b;
+    border-radius:15px;
+    padding:20px;
+    border:2px solid transparent;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-4px);
+}
+
+.card h3{
+    margin-bottom:10px;
+}
+
+.card p{
+    margin-bottom:6px;
+    color:#cbd5e1;
+}
+
+.normal{
+    border-left:6px solid #22c55e;
+}
+
+.critico{
+    border-left:6px solid #ef4444;
+    animation:pulsar 1s infinite;
+}
+
+/* STATUS */
+
+.status{
+    display:inline-block;
+    margin-top:10px;
+    padding:6px 12px;
+    border-radius:20px;
+    font-size:13px;
+    font-weight:bold;
+}
+
+.status-normal{
+    background:#22c55e;
+    color:white;
+}
+
+.status-critico{
+    background:#ef4444;
+    color:white;
+}
+
+/* GRÁFICO */
+
+.grafico-container{
+    background:#1e293b;
+    padding:25px;
+    border-radius:15px;
+}
+
+.grafico-container h2{
+    margin-bottom:20px;
+}
+
+/* ANIMAÇÃO CRÍTICA */
+
+@keyframes pulsar{
+
+    0%{
+        transform:scale(1);
+        box-shadow:0 0 0 rgba(239,68,68,0.5);
+    }
+
+    50%{
+        transform:scale(1.03);
+        box-shadow:0 0 20px rgba(239,68,68,0.8);
+    }
+
+    100%{
+        transform:scale(1);
+        box-shadow:0 0 0 rgba(239,68,68,0.5);
+    }
+}
+
+/* RESPONSIVO */
+
+@media(max-width:900px){
+
+    .container{
+        flex-direction:column;
+    }
+
+    .sidebar{
+        width:100%;
+        border-right:none;
+        border-bottom:2px solid #334155;
+    }
+
+}
